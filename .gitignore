@@ -1,31 +1,34 @@
-# Built things
-_Debug/
-Compiled/
+# Gradle files
+.gradle/
+build/
 
-# AudioCache can be rebuilt from sources
-AudioCache/
+# Local configuration file (sdk path, etc)
+local.properties
 
-# Lockfile
-_OpenInEditor.lock
+# Log/OS Files
+*.log
 
-# User settings
-Game.agf.user
-*.crm.user
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+output-metadata.json
 
-# Backups
-Game.agf.bak
-backup_acsprset.spr
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
 
-# Memory dumps
-*.dmp
+# Keystore files
+*.jks
+*.keystore
 
-# Temporary files
-# temporarily created during sprite or room background compression
-~aclzw.tmp
-# temporary, main game data, before getting packed into exe
-game28.dta
-# temporary build of the game before being moved to Compiled/ folder
-*.exe
+# Google Services (e.g. APIs or Firebase)
+google-services.json
 
-# Log files
-warnings.log
+# Android Profiling
+*.hprof
